@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 AI Language Translator</h2>
+
+    <!-- Input text -->
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <!-- Language selection -->
+    <div class="row">
+        <select id="sourceLang">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="mr">Marathi</option>
+            <option value="es">Spanish</option>
+        </select>
+
+        <span>➡</span>
+
+        <select id="targetLang">
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="es">Spanish</option>
+        </select>
+    </div>
+
+    <!-- Buttons -->
+    <button onclick="translateText()">Translate</button>
+    <button onclick="copyText()">Copy</button>
+    <button onclick="speakText()">🔊 Speak</button>
+
+    <!-- Output -->
+    <textarea id="outputText" placeholder="Translated text..." readonly></textarea>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
